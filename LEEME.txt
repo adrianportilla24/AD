@@ -1,0 +1,41 @@
+INVITACIÓN DIGITAL — PRIMERA COMUNIÓN DE SALOMÉ
+
+Esta versión mejora el diseño para pantallas pequeñas y conserva la estética rosa, floral y dorada.
+
+ARCHIVOS:
+- index.html: contenido y secciones.
+- styles.css: diseño, tipografías, proporciones y adaptación responsive.
+- script.js: sobre animado, cuenta regresiva y confirmación por WhatsApp.
+- assets/fondo-floral-comunion.webp: nuevo fondo floral con textura de papel acuarela.
+- assets/tarjeta-salome.webp: tarjeta original.
+- img/: ilustración recortada usada en la invitación.
+- salome.ics: evento para guardar en el calendario.
+
+CAMBIOS DE ESTA VERSIÓN:
+1. Fondo floral texturizado, adaptable a pantallas pequeñas y grandes.
+2. Títulos y subtítulos cursivos más grandes y con mayor contraste.
+3. Contenedores con transparencia moderada: se aprecia el fondo sin sacrificar la lectura.
+4. Tarjetas de ceremonia y recepción con ancho, iconos y espacios uniformes.
+5. Panel de padres y padrinos con proporciones consistentes.
+6. Sección “Confirma tu asistencia” con título más visible y formulario mejor proporcionado.
+7. Campos y botones cómodos para tocar desde el celular.
+
+ANTES DE PUBLICAR:
+- Verifica que el número de WhatsApp configurado en script.js sea el correcto.
+- Comprueba el enlace de Google Maps para Casa Campestre San Fernando.
+- Mantén las carpetas assets e img junto a index.html, styles.css y script.js.
+
+PARA ACTUALIZAR GITHUB:
+Reemplaza los archivos anteriores por el contenido de esta carpeta y realiza Commit changes.
+
+
+ACTUALIZACION DEL FONDO:
+- Se sustituyo el fondo anterior por un fondo floral acuarelado que combina con la tarjeta de referencia.
+- Incluye rosas rosadas, flores blancas, follaje verde, detalles dorados y textura de papel.
+- El fondo no contiene textos ni ilustraciones duplicadas: queda como marco decorativo detrás de la invitación.
+- En PC se limita a un ancho máximo visual de 1100 px para conservar las proporciones.
+- En celulares ocupa el 100% del ancho y repite verticalmente sin deformar ni recortar las flores laterales.
+- Los paneles mantienen una transparencia moderada para que el fondo se vea sin afectar la lectura.
+
+IMPORTANTE:
+Mantener assets/fondo-floral-comunion.webp en la misma ruta. No mover ni renombrar esa imagen.
